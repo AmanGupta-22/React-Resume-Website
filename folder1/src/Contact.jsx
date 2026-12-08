@@ -10,8 +10,8 @@ const Contact = () => {
     </a></p>
       <p>Phone: 9821XXXXXX</p>
       <p>
-        <a href="https://github.com/"><img src="GitHub-logo" alt="logo" /></a>
-        GitHub
+        <a href="https://github.com/" target="blank"><img src="GitHub-logo.png" alt="logo" /></a>
+     Github
       </p>
     </section>
     </div>
